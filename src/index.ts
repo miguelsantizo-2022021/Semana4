@@ -1,1 +1,3 @@
-console.log("Hello, TypeScript!");
+import { iniciarMenu } from './menu/menu';
+
+iniciarMenu();
